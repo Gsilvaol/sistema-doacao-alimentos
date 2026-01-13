@@ -1,0 +1,192 @@
+:root {
+    --primary-color: #2f855a; 
+    --secondary-color: #276749; 
+    --modal-bg: #ffffff;
+    --modal-shadow: rgba(0, 0, 0, 0.2);
+    --modal-title-color: var(--primary-color);
+    --modal-message-color: #333;
+    --button-secondary-bg: #f0f0f0;
+    --button-secondary-color: #333;
+    --button-secondary-hover-bg: #e0e0e0;
+    
+    --doacao-card-bg: var(--modal-bg); 
+    --doacao-card-shadow: rgba(0, 0, 0, 0.08);
+    --doacao-card-border-left: var(--primary-color);
+    --doacao-card-h3: var(--primary-color);
+    --doacao-card-p: #555;
+    --doacao-card-button-bg: var(--primary-color);
+    --doacao-card-button-color: white; 
+    --doacao-card-button-hover-bg: var(--secondary-color);
+    --doacao-card-button-delete-bg: #f8f8f8;
+    --doacao-card-button-delete-color: #d32f2f;
+    --doacao-card-button-delete-border: #d32f2f;
+    --doacao-card-button-delete-hover-bg: #ffecec;
+}
+
+
+.custom-alert {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+.alert-content {
+    background-color: var(--modal-bg);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px var(--modal-shadow);
+    max-width: 450px;
+    width: 90%;
+    text-align: center;
+    animation: modalFadeIn 0.3s ease-out;
+}
+
+@keyframes modalFadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.alert-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--modal-title-color);
+    margin-bottom: 15px;
+}
+
+.alert-message {
+    font-size: 16px;
+    color: var(--modal-message-color);
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+.alert-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.alert-button {
+    padding: 10px 25px;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    border: none;
+}
+
+.alert-button-primary {
+    background-color: var(--primary-color);
+    color: var(--doacao-card-button-color); 
+}
+
+.alert-button-primary:hover {
+    background-color: var(--secondary-color);
+    transform: translateY(-2px);
+}
+
+.alert-button-secondary {
+    background-color: var(--button-secondary-bg);
+    color: var(--button-secondary-color);
+}
+
+.alert-button-secondary:hover {
+    background-color: var(--button-secondary-hover-bg);
+}
+
+/* Modal de edição */
+.edit-modal-content {
+    background-color: var(--modal-bg);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px var(--modal-shadow);
+    max-width: 500px;
+    width: 90%;
+    animation: modalFadeIn 0.3s ease-out;
+}
+
+.edit-modal-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--modal-title-color);
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.doacao-card {
+    background-color: var(--doacao-card-bg);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px var(--doacao-card-shadow);
+    margin-bottom: 15px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    border-left: 4px solid var(--doacao-card-border-left);
+}
+
+.doacao-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px var(--modal-shadow); 
+}
+
+.doacao-card h3 {
+    color: var(--doacao-card-h3);
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.doacao-card p {
+    margin: 8px 0;
+    color: var(--doacao-card-p);
+}
+
+.doacao-card button {
+    padding: 8px 15px;
+    margin-right: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.doacao-card button:first-of-type {
+    background-color: var(--doacao-card-button-bg);
+    color: var(--doacao-card-button-color);
+}
+
+.doacao-card button:first-of-type:hover {
+    background-color: var(--doacao-card-button-hover-bg);
+}
+
+.doacao-card button:last-of-type {
+    background-color: var(--doacao-card-button-delete-bg);
+    color: var(--doacao-card-button-delete-color);
+    border: 1px solid var(--doacao-card-button-delete-border);
+}
+
+.doacao-card button:last-of-type:hover {
+    background-color: var(--doacao-card-button-delete-hover-bg);
+}
+
+@media (max-width: 768px) {
+    .alert-content, .edit-modal-content {
+        padding: 20px 15px;
+    }
+    
+    .alert-buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .alert-button {
+        width: 100%;
+    }
+}

@@ -1,0 +1,171 @@
+:root {
+  --primary-color: #2f855a;
+  --primary-dark: #276749;
+  --text-dark: #2d3748;
+  --text-light: #718096;
+  --bg-light: #f8f9fa;
+  --white: #ffffff;
+  --error-color: #e53e3e;
+  --warning-color: #dd6b20;
+
+  --header-bg: var(--white);
+  --header-shadow: rgba(0,0,0,0.1);
+  --logo-color: var(--primary-color);
+  --username-color: var(--text-dark);
+  --btn-outline-border: var(--primary-color);
+  --btn-outline-color: var(--primary-color);
+  --btn-outline-hover-bg: var(--primary-color);
+  --btn-outline-hover-color: var(--white);
+  --section-title-color: var(--primary-color);
+  
+  --card-bg: var(--white); 
+  --card-shadow: rgba(0, 0, 0, 0.08); 
+  --card-border-left: var(--primary-color);  
+  --card-h3: var(--primary-color); 
+  --info-p: var(--text-light); 
+  --info-strong: var(--text-dark); 
+
+  --filtro-border: #ddd;
+  --status-pendente-bg: #fff3cd;
+  --status-pendente-color: #856404;
+  --status-aprovado-bg: #d4edda;
+  --status-aprovado-color: #155724;
+  --status-recusado-bg: #f8d7da;
+  --status-recusado-color: #721c24;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  background-color: var(--header-bg);
+  box-shadow: 0 2px 4px var(--header-shadow);
+  padding: 1rem 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.logo {
+  color: var(--primary-color);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.username {
+  font-weight: 500;
+  color: var(--username-color);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid var(--btn-outline-border);
+  color: var(--btn-outline-color);
+  padding: 0.5rem 1rem;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-outline:hover {
+  background: var(--btn-outline-hover-bg);
+  color: var(--btn-outline-hover-color);
+}
+
+.solicitacoes-section {
+  padding: 2rem 0;
+  flex: 1;
+  background-color: var(--bg-light); 
+  color: var(--text-dark); 
+}
+
+.lista-solicitacoes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.solicitacao-card {
+  background: var(--card-bg);
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 3px 10px var(--card-shadow);
+  border-left: 4px solid var(--card-border-left);
+}
+
+.solicitacao-card h3 {
+  color: var(--card-h3);
+  margin-top: 0;
+}
+
+.solicitacao-info p {
+  margin: 0.5rem 0;
+  color: var(--info-p);
+}
+
+.solicitacao-info strong {
+  color: var(--info-strong);
+}
+
+.status {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.status-pendente {
+  background-color: var(--status-pendente-bg);
+  color: var(--status-pendente-color);
+}
+
+.status-aprovado {
+  background-color: var(--status-aprovado-bg);
+  color: var(--status-aprovado-color);
+}
+
+.status-recusado {
+  background-color: var(--status-recusado-bg);
+  color: var(--status-recusado-color);
+}
+
+.filtros {
+  margin-bottom: 1.5rem;
+}
+
+.filtro-select {
+  padding: 0.75rem;
+  border: 1px solid var(--filtro-border);
+  border-radius: 8px;
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--white);
+  color: var(--text-dark); 
+}
+
+@media (max-width: 768px) {
+    .solicitacoes-section {
+        padding: 1.5rem 0;
+    }
+    .lista-solicitacoes {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Doações Disponíveis - Doe Alimentos</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link rel="stylesheet" href="/src/styles/instituicoes.css" />
+    <link rel="stylesheet" href="/src/styles/modals.css" />
+    <link rel="stylesheet" href="/src/styles/dark-mode.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <h1 class="logo">Doe Alimentos</h1>
+        <nav class="nav">
+          <span class="username">Olá, Instituição</span>
+          <button id="logoutBtn" class="btn btn-outline">Sair</button>
+          <button id="themeToggle" class="btn-theme-toggle" aria-label="Alternar tema"> <i class="fas fa-moon"></i>
+        </nav>
+      </div>
+    </header>
+
+    <section class="instituicoes-section">
+      <div class="container">
+        <h2 class="section-title">Doações Disponíveis</h2>
+
+        <div class="filtro-doacoes">
+          <select id="filtroCategoria" class="filtro-select">
+            <option value="">Todas Categorias</option>
+            <option value="perecivel">Perecíveis</option>
+            <option value="nao-perecivel">Não Perecíveis</option>
+          </select>
+          <input
+            type="text"
+            id="buscaDoacao"
+            class="filtro-input"
+            placeholder="Buscar por alimento..."
+          />
+        </div>
+
+        <div class="lista-doacoes" id="listaDoacoes">
+          <!-- Doações carregadas via JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <script src="/scripts/instituicoes.js"></script>
+    <script src="/scripts/modals.js"></script> 
+    <script src="/scripts/theme.js"></script>
+  </body>
+</html>

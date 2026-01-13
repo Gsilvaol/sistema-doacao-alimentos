@@ -1,0 +1,153 @@
+:root {
+    --primary-color: #2f855a;
+    --primary-dark: #276749;
+    --text-dark: #333;
+    --text-light: #666;
+    --bg-light: #f8f9fa;
+    --white: #ffffff;
+    --header-bg: var(--white);
+    --header-shadow: rgba(0,0,0,0.1);
+    --hero-bg: #e6fffa;
+    --footer-bg: var(--primary-color);
+    --footer-text: var(--white);
+    --card-bg: var(--white);
+    --card-shadow: rgba(0,0,0,0.05);
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--bg-light); 
+  color: var(--text-dark); 
+}
+
+.header {
+  background-color: var(--header-bg); 
+  box-shadow: 0 2px 4px var(--header-shadow); 
+}
+
+.header .container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: var(--primary-color); 
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.nav a {
+  margin-left: 20px;
+  color: var(--text-dark); 
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav a:hover {
+  color: var(--primary-color); 
+}
+
+.hero {
+  background: var(--hero-bg); 
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 36px;
+  color: var(--primary-color); 
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.btn-primary {
+  background-color: var(--primary-color); 
+  color: var(--white); 
+  padding: 12px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-dark); 
+}
+
+.como-funciona {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.como-funciona h3 {
+  font-size: 28px;
+  margin-bottom: 40px;
+  color: var(--text-dark); 
+}
+
+.etapas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.etapa {
+  flex: 1 1 250px;
+  background: var(--card-bg); 
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px var(--card-shadow); 
+}
+
+.etapa i {
+  font-size: 36px;
+  color: var(--primary-color); 
+  margin-bottom: 10px;
+}
+
+.etapa h4 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.etapa p {
+  font-size: 14px;
+  color: var(--text-light); 
+}
+
+.footer {
+  background-color: var(--footer-bg); 
+  color: var(--footer-text);
+  text-align: center;
+  padding: 20px;
+  margin-top: 60px;
+}
+
+@media (max-width: 768px) {
+  .header .container {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .nav {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .nav .btn {
+    margin: 5px;
+  }
+}

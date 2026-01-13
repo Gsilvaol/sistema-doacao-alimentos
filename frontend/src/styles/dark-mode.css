@@ -1,0 +1,286 @@
+body.dark-mode {
+    --primary-color: #4CAF50; 
+    --primary-dark: #388E3C;
+    --text-dark: #e0e0e0; 
+    --text-light: #b0b0b0; 
+    --bg-light: #1a1a1a; 
+    --white: #2c2c2c; 
+    --header-bg: #222;
+    --header-shadow: rgba(255, 255, 255, 0.1);
+    --hero-bg: #333;
+    --footer-bg: #222;
+    --footer-text: #b0b0b0;
+    --card-bg: #2c2c2c;
+    --card-shadow: rgba(0, 0, 0, 0.4); 
+    --border-color: #444;
+    --input-bg: #333;
+    --input-border: #555;
+    --error-color: #e57373; 
+    --warning-color: #ffb74d; 
+
+    --dashboard-card-bg: var(--card-bg);
+    --dashboard-card-shadow: var(--card-shadow);
+    --dashboard-section-bg: var(--bg-light);
+
+    --doacao-card-bg: var(--card-bg);
+    --doacao-card-shadow: var(--card-shadow);
+    --doacao-card-border-left: var(--primary-color);
+    --doacao-card-h3-color: var(--text-dark);
+    --doacao-card-p-color: var(--text-light);
+    --doacao-card-button-bg: var(--primary-color);
+    --doacao-card-button-color: var(--text-dark); 
+    --doacao-card-button-hover-bg: var(--primary-dark);
+    --doacao-card-button-delete-bg: #4a4a4a; 
+    --doacao-card-button-delete-color: var(--error-color);
+    --doacao-card-button-delete-border: var(--error-color);
+    --doacao-card-button-delete-hover-bg: #5a5a5a; 
+
+    --solicitacao-card-bg: var(--card-bg);
+    --solicitacao-card-shadow: var(--card-shadow);
+    --solicitacao-card-border-left: var(--primary-color);
+    --solicitacao-card-h3-color: var(--text-dark);
+    --solicitacao-info-p-color: var(--text-light);
+    --solicitacao-info-strong-color: var(--text-dark);
+    
+    --admin-header-bg: var(--header-bg);
+    --admin-header-shadow: var(--header-shadow);
+    --admin-logo-color: var(--primary-color); 
+    --grafico-container-bg: var(--card-bg);
+    --grafico-container-shadow: var(--card-shadow);
+    --sem-doacoes-color: var(--text-light);
+}
+
+body.dark-mode {
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+}
+
+body.dark-mode .header {
+    background-color: var(--header-bg);
+    box-shadow: 0 2px 4px var(--header-shadow);
+}
+
+body.dark-mode .logo,
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode .card-title,
+body.dark-mode .card-value,
+body.dark-mode .username,
+body.dark-mode .section-title {
+    color: var(--text-dark);
+}
+
+body.dark-mode .hero {
+    background-color: var(--hero-bg);
+}
+
+body.dark-mode .footer {
+    background-color: var(--footer-bg);
+    color: var(--footer-text);
+}
+
+body.dark-mode .nav a {
+    color: var(--text-light);
+}
+
+body.dark-mode .nav a:hover {
+    color: var(--primary-color);
+}
+
+body.dark-mode .btn-primary {
+    background-color: var(--primary-color);
+    color: var(--text-dark); 
+}
+
+body.dark-mode .btn-primary:hover {
+    background-color: var(--primary-dark);
+}
+
+body.dark-mode .como-funciona h3 {
+    color: var(--text-dark);
+}
+
+body.dark-mode .etapa {
+    background: var(--card-bg);
+    box-shadow: 0 2px 8px var(--card-shadow);
+}
+
+body.dark-mode .etapa i {
+    color: var(--primary-color);
+}
+
+body.dark-mode .etapa h4 {
+    color: var(--text-dark);
+}
+
+body.dark-mode .etapa p {
+    color: var(--text-light);
+}
+
+body.dark-mode .form-container,
+body.dark-mode .cadastro-card,
+body.dark-mode .card,
+body.dark-mode .doacao-card,
+body.dark-mode .solicitacao-card,
+body.dark-mode .stat-card,
+body.dark-mode .team-member,
+body.dark-mode .grafico-container {
+    background-color: var(--card-bg);
+    box-shadow: 0 4px 15px var(--card-shadow); 
+    border-color: var(--border-color); 
+}
+
+body.dark-mode .form-box label,
+body.dark-mode .form-group label {
+    color: var(--text-light);
+}
+
+body.dark-mode .form-box input,
+body.dark-mode .form-box select,
+body.dark-mode .cadastro-form input,
+body.dark-mode .cadastro-form select,
+body.dark-mode .filtro-select,
+body.dark-mode .filtro-input {
+    background-color: var(--input-bg);
+    border-color: var(--input-border);
+    color: var(--text-dark);
+}
+
+body.dark-mode .form-box input:focus,
+body.dark-mode .cadastro-form input:focus,
+body.dark-mode .cadastro-form select:focus,
+body.dark-mode .filtro-select:focus,
+body.dark-mode .filtro-input:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 2px rgba(76, 175, 80, 0.2);
+}
+
+body.dark-mode .btn-outline {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+body.dark-mode .btn-outline:hover {
+    background: var(--primary-color);
+    color: var(--text-dark); 
+}
+
+
+body.dark-mode .doacao-card,
+body.dark-mode .solicitacao-card {
+    background-color: var(--doacao-card-bg);
+    box-shadow: 0 3px 10px var(--doacao-card-shadow);
+    border-left-color: var(--doacao-card-border-left);
+}
+
+body.dark-mode .doacao-card h3,
+body.dark-mode .solicitacao-card h3 {
+    color: var(--doacao-card-h3-color);
+}
+
+body.dark-mode .doacao-info p,
+body.dark-mode .solicitacao-info p {
+    color: var(--doacao-card-p-color);
+}
+
+body.dark-mode .doacao-info strong,
+body.dark-mode .solicitacao-info strong {
+    color: var(--text-dark);
+}
+
+
+body.dark-mode .solicitar-btn,
+body.dark-mode .doacao-card button:first-of-type {
+    background-color: var(--doacao-card-button-bg);
+    color: var(--doacao-card-button-color);
+}
+
+body.dark-mode .solicitar-btn:hover,
+body.dark-mode .doacao-card button:first-of-type:hover {
+    background-color: var(--doacao-card-button-hover-bg);
+}
+
+body.dark-mode .doacao-card button:last-of-type { 
+    background-color: var(--doacao-card-button-delete-bg);
+    color: var(--doacao-card-button-delete-color);
+    border: 1px solid var(--doacao-card-button-delete-border);
+}
+
+body.dark-mode .doacao-card button:last-of-type:hover {
+    background-color: var(--doacao-card-button-delete-hover-bg);
+}
+
+/* Modals */
+body.dark-mode .custom-alert {
+    background-color: rgba(0, 0, 0, 0.7); 
+}
+
+body.dark-mode .alert-content,
+body.dark-mode .edit-modal-content {
+    background-color: var(--card-bg);
+    box-shadow: 0 5px 15px var(--card-shadow);
+}
+
+body.dark-mode .alert-title {
+    color: var(--primary-color);
+}
+
+body.dark-mode .alert-message {
+    color: var(--text-light);
+}
+
+body.dark-mode .alert-button-primary {
+    background-color: var(--primary-color);
+    color: var(--text-dark);
+}
+
+body.dark-mode .alert-button-primary:hover {
+    background-color: var(--primary-dark);
+}
+
+body.dark-mode .alert-button-secondary {
+    background-color: #555;
+    color: #e0e0e0;
+}
+
+body.dark-mode .alert-button-secondary:hover {
+    background-color: #666;
+}
+
+
+.btn-theme-toggle {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: var(--text-dark); 
+    margin-left: 15px;
+    transition: color 0.3s ease;
+}
+
+.btn-theme-toggle:hover {
+    color: var(--primary-color); 
+}
+
+body.dark-mode .filtro-input {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23b0b0b0'%3E%3Cpath d='M15.5 14h-.79l-.28-.27a6.5 6.5 0 0 0 1.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 0 0-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 0 0 5.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z'/%3E%3C/svg%3E");
+    background-color: var(--input-bg);
+    color: var(--text-dark);
+}
+
+body.dark-mode .status-pendente {
+  background-color: #664d03; 
+  color: #ffc107; 
+}
+
+body.dark-mode .status-aprovado, body.dark-mode .status-entregue {
+  background-color: #0f5132; 
+  color: #198754; 
+}
+
+body.dark-mode .status-recusado {
+  background-color: #842029; 
+  color: #dc3545; 
+}

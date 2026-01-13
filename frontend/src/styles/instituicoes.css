@@ -1,0 +1,203 @@
+:root {
+  --primary-color: #2f855a;
+  --primary-dark: #276749;
+  --text-dark: #2d3748;
+  --text-light: #718096;
+  --bg-light: #f8f9fa;
+  --white: #ffffff;
+  --error-color: #e53e3e;
+  
+  --header-bg: var(--white);
+  --header-shadow: rgba(0, 0, 0, 0.1);
+  --username-color: var(--text-dark);
+  --btn-outline-border: var(--primary-color);
+  --btn-outline-color: var(--primary-color);
+  --btn-outline-hover-bg: var(--primary-color);
+  --btn-outline-hover-color: var(--white);
+  --section-title-color: var(--primary-color);
+  --filtro-border: #ddd;
+  --filtro-input-bg-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23718096'%3E%3Cpath d='M15.5 14h-.79l-.28-.27a6.5 6.5 0 0 0 1.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 0 0-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 0 0 5.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z'/%3E%3C/svg%3E");
+  
+  --card-bg: var(--white); 
+  --card-shadow: rgba(0, 0, 0, 0.08); 
+  --card-border-left: var(--primary-color); 
+  --card-h3: var(--primary-color); 
+  --info-p: var(--text-light); 
+  --info-strong: var(--text-dark); 
+
+  --solicitar-btn-bg: var(--primary-color);
+  --solicitar-btn-color: var(--white);
+  --solicitar-btn-hover-bg: var(--primary-dark);
+  --sem-doacoes-color: var(--text-light);
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.header {
+  background-color: var(--header-bg);
+  box-shadow: 0 2px 4px var(--header-shadow);
+  padding: 1rem 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.logo {
+  color: var(--primary-color);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.username {
+  font-weight: 500;
+  color: var(--username-color);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid var(--btn-outline-border);
+  color: var(--btn-outline-color);
+  padding: 0.5rem 1rem;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-outline:hover {
+  background: var(--btn-outline-hover-bg);
+  color: var(--btn-outline-hover-color);
+}
+
+/* Seção Principal */
+.instituicoes-section {
+  flex: 1;
+  padding: 2rem 0;
+  background-color: var(--bg-light); 
+  color: var(--text-dark); 
+}
+
+.section-title {
+  color: var(--section-title-color);
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 1.75rem;
+}
+
+/* Filtros */
+.filtro-doacoes {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.filtro-select, .filtro-input {
+  flex: 1;
+  min-width: 200px;
+  padding: 0.75rem;
+  border: 1px solid var(--filtro-border);
+  border-radius: 8px;
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--white); 
+  color: var(--text-dark); 
+}
+
+.filtro-input {
+  padding-left: 2.5rem;
+  background-image: var(--filtro-input-bg-image);
+  background-repeat: no-repeat;
+  background-position: 1rem center;
+  background-size: 1.2rem;
+}
+
+/* Lista de Doações */
+.lista-doacoes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.doacao-card {
+  background: var(--card-bg);
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 3px 10px var(--card-shadow);
+  border-left: 4px solid var(--card-border-left);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.doacao-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px var(--card-shadow); 
+}
+
+.doacao-card h3 {
+  color: var(--card-h3);
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.doacao-info {
+  margin-bottom: 1.5rem;
+}
+
+.doacao-info p {
+  margin: 0.5rem 0;
+  color: var(--info-p);
+}
+
+.doacao-info strong {
+  color: var(--info-strong);
+}
+
+.solicitar-btn {
+  background: var(--solicitar-btn-bg);
+  color: var(--solicitar-btn-color);
+  border: none;
+  padding: 0.75rem;
+  border-radius: 6px;
+  width: 100%;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.solicitar-btn:hover {
+  background: var(--solicitar-btn-hover-bg);
+}
+
+.sem-doacoes {
+  text-align: center;
+  grid-column: 1 / -1;
+  color: var(--sem-doacoes-color);
+}
+
+
+@media (max-width: 768px) {
+  .filtro-doacoes {
+    flex-direction: column;
+  }
+
+  .lista-doacoes {
+    grid-template-columns: 1fr;
+  }
+}

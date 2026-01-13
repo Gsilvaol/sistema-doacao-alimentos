@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <title>Cadastro - Doe Alimentos</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="/src/styles/cadastro.css" />
+    <link rel="stylesheet" href="/src/styles/modals.css" />
+    <link rel="stylesheet" href="/src/styles/dark-mode.css">
+  </head>
+  <body>
+    <!-- Header Fixo -->
+    <header class="header">
+      <div class="container">
+        <h1 class="logo">Doe Alimentos</h1>
+        <nav class="nav">
+          <a href="index.html">Início</a>
+          <a href="login.html">Login</a>
+          <a href="cadastro.html">Cadastre-se</a>
+          <a href="sobre.html" class="nav-link">Sobre</a> <button id="themeToggle" class="btn-theme-toggle" aria-label="Alternar tema">
+          <i class="fas fa-moon"></i>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Cadastro Section -->
+    <section class="cadastro-section">
+      <div class="container">
+        <div class="cadastro-card">
+          <h2 class="cadastro-title">Cadastre-se</h2>
+          <!-- Atualize a seção do formulário para incluir feedback visual -->
+<form id="cadastroForm" class="cadastro-form">
+  <div class="input-group">
+    <i class="fas fa-user"></i>
+    <input type="text" id="nome" placeholder="Nome completo" required minlength="3" />
+    <span class="input-error"></span>
+  </div>
+  <div class="input-group">
+    <i class="fas fa-envelope"></i>
+    <input type="email" id="email" placeholder="E-mail válido" required />
+    <span class="input-error"></span>
+  </div>
+  <div class="input-group">
+    <i class="fas fa-phone"></i>
+    <input type="text" id="telefone" placeholder="(00) 00000-0000" required minlength="14" maxlength="15" />
+    <span class="input-error"></span>
+  </div>
+  <div class="input-group">
+    <i class="fas fa-map-marker-alt"></i>
+    <input type="text" id="endereco" placeholder="Endereço completo" required minlength="5" />
+    <span class="input-error"></span>
+  </div>
+  <div class="input-group">
+    <i class="fas fa-users"></i>
+    <select id="tipo" required>
+      <option value="" disabled selected>Selecione o tipo de usuário</option>
+      <option value="doador">Doador</option>
+      <option value="instituicao">Instituição</option>
+    </select>
+    <span class="input-error"></span>
+  </div>
+  <div class="input-group">
+    <i class="fas fa-lock"></i>
+    <input type="password" id="senha" placeholder="Senha (mínimo 6 caracteres)" required minlength="6" />
+    <span class="input-error"></span>
+  </div>
+  <button type="submit" class="btn btn-primary">
+    <i class="fas fa-user-plus"></i> Cadastrar
+  </button>
+</form>
+          <p class="cadastro-text">
+            Já tem uma conta? <a href="login.html">Faça login</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p class="footer-text">
+          &copy; 2025 Sistema de Doação de Alimentos. Todos os direitos reservados.
+        </p>
+      </div>
+    </footer>
+
+    <script src="/scripts/cadastro.js"></script>
+    <script src="/scripts/modals.js"></script>
+    <script src="/scripts/theme.js"></script>
+  </body>
+</html>
